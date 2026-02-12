@@ -1,5 +1,5 @@
 {
-  "name": "@scopecraft/cmd",
+  "name": "@iflow-mcp/scopecraft-cmd",
   "version": "2.1.6",
   "description": "CLI and MCP server for managing Markdown-Driven Task Management (MDTM) files with or without Roo Commander",
   "type": "module",
@@ -9,13 +9,7 @@
     "LICENSE"
   ],
   "bin": {
-    "scopecraft": "dist/cli/cli.js",
-    "sc": "dist/cli/cli.js",
-    "scopecraft-mcp": "dist/mcp/cli.js",
-    "sc-mcp": "dist/mcp/cli.js",
-    "stdio": "dist/mcp/stdio-cli.js",
-    "scopecraft-stdio": "dist/mcp/stdio-cli.js",
-    "sc-stdio": "dist/mcp/stdio-cli.js"
+    "iflow-mcp_scopecraft-cmd": "dist/mcp/stdio-cli.js"
   },
   "scripts": {
     "build": "bun build ./src/cli/cli.ts ./src/mcp/cli.ts ./src/mcp/stdio-cli.ts --outdir ./dist --target node && chmod +x ./dist/cli/cli.js ./dist/mcp/cli.js ./dist/mcp/stdio-cli.js && cp -r src/templates dist/",
